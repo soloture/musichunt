@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "picks": [
+    {
+      "name": "Sam Michnik",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "First Word Records already seeded. New artist discovery -- his debut solo EP for the label.",
+      "genres": ["Soul", "Hip Hop", "Psychedelic"],
+      "bio": "\"Mad Honey\" (November 20, 2026, First Word Records, cat. FW348) is the debut solo EP from Sam Michnik -- a Poland-born, London-based drummer/producer and Unit 31 co-founder known for work with Ego Ella May, Alfa Mist and Tom Misch -- featuring guest vocalists Lex Amor, Brother Portrait and Allysha Joy.",
+      "why_listen": "Soulful, psychedelic-tinged grooves with understated hip-hop rhythms -- good for a warmer, more head-nodding stretch of a set.",
+      "links": {
+        "bandcamp": "https://sammichnik.bandcamp.com/album/mad-honey"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://sammichnik.bandcamp.com/album/mad-honey",
+      "release": {
+        "title": "Mad Honey",
+        "release_type": "EP",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "name": "Alex Albrecht",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Mule Musiq already seeded. New artist discovery -- his second EP for the label, following 2022's \"A Clearing.\"",
+      "genres": ["Deep House", "Electronica", "Balearic"],
+      "bio": "\"In The Turpid Heat Of The Afternoon\" (Mule Musiq, cat. 311) is a four-track EP from Melbourne producer Alex Albrecht (also one half of Albrecht La'Brooy), blending balearic intricacies, deep house and electronica, often built from his own field recordings.",
+      "why_listen": "Warm, textured deep house with a strong sense of place -- good for a reflective, atmospheric stretch of a set.",
+      "links": {
+        "bandcamp": "https://mulemusiq.bandcamp.com/album/in-the-turpid-heat-of-the-afternoon"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://mulemusiq.bandcamp.com/album/in-the-turpid-heat-of-the-afternoon",
+      "release": {
+        "title": "In The Turpid Heat Of The Afternoon",
+        "release_type": "EP",
+        "date": "2026-11-06"
+      }
+    }
+  ]
+}
