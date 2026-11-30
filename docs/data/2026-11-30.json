@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "picks": [
+    {
+      "name": "Hodge",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- Interdimensional Transmissions. Out today, distinct from his recent \"Big Splash\" album and \"Wiggler / Trust\" single.",
+      "genres": ["Techno", "Dub Techno"],
+      "bio": "\"Magenta Glow EP\" (November 30, 2026, Interdimensional Transmissions, cat. IT 56) is a new four-track EP from Bristol producer Hodge -- \"Floating on Air,\" \"Magenta Glow,\" \"Tension / Release\" and \"Oankali.\"",
+      "why_listen": "Hypnotic, dub-leaning techno from a dependable Bristol producer -- a solid driver for a deeper, rolling stretch of a set.",
+      "links": {
+        "bandcamp": "https://hodgebristol.bandcamp.com/album/magenta-glow-ep-it-56"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://hodgebristol.bandcamp.com/album/magenta-glow-ep-it-56",
+      "release": {
+        "title": "Magenta Glow EP",
+        "release_type": "EP",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "MJ Nebreda",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- Giant Music. Exact Bandcamp track page unconfirmable via search, so the purchase link uses her confirmed-live Bandcamp root.",
+      "genres": ["Latin Club", "Perreo", "Raptor House"],
+      "bio": "\"Pussy Pop\" (November 19, 2026, Giant Music) is a frenetic, vocal-driven Latin club single from Peruvian-Venezuelan DJ/producer MJ Nebreda, a Miami-based artist and scholar of perreo and raptor house roots.",
+      "why_listen": "High-energy, vocal-forward Latin club production -- good for a peak-time, perreo-leaning stretch of a set.",
+      "links": {
+        "bandcamp": "https://mjnebredalive.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://mjnebredalive.bandcamp.com",
+      "release": {
+        "title": "Pussy Pop",
+        "release_type": "single",
+        "date": "2026-11-19"
+      }
+    }
+  ]
+}

@@ -1312,5 +1312,27 @@
       "bandcamp": "https://2000black.bandcamp.com"
     },
     "notes": "Dego's (4Hero) own collective/label."
+  },
+  {
+    "name": "Interdimensional Transmissions",
+    "source": "discovered",
+    "genres": [
+      "Techno",
+      "Dub Techno"
+    ],
+    "links": {
+      "bandcamp": "https://ithq.bandcamp.com"
+    },
+    "notes": "Detroit techno label; Hodge's Magenta Glow EP featured here."
+  },
+  {
+    "name": "Giant Music",
+    "source": "discovered",
+    "genres": [
+      "Latin Club",
+      "Perreo"
+    ],
+    "links": {},
+    "notes": "Label behind MJ Nebreda's Pussy Pop single."
   }
 ]
