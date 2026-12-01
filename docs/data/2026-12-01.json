@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "picks": [
+    {
+      "name": "Roska",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- Tectonic Recordings. His track \"Treadstone\" anchors this 12-track various-artists compilation curated by label founder Pinch, alongside J:Kenzo, SHXCXCHCXSH, Manami and others.",
+      "genres": ["UK Funky", "Garage", "Bass"],
+      "bio": "\"Tectonic Sound: Vol. 2\" (November 13, 2026, Tectonic Recordings, cat. TECLP029) is a 12-track Pinch-curated compilation featuring Roska's \"Treadstone\" alongside J:Kenzo, SHXCXCHCXSH, Manami, Sir Hiss and others -- Roska is the UK Funky pioneer behind Roska Kicks & Snares.",
+      "why_listen": "Skippy, bass-heavy UK funky from a genre pioneer, in good company on a strong label sampler -- a solid pick for a bouncier, bass-forward stretch of a set.",
+      "links": {
+        "bandcamp": "https://tectonicrecordings.bandcamp.com/album/tectonic-sound-vol-2"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://tectonicrecordings.bandcamp.com/album/tectonic-sound-vol-2",
+      "release": {
+        "title": "Tectonic Sound: Vol. 2",
+        "release_type": "compilation",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "name": "Umberto Vitiello",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Multi Culti already seeded. New artist discovery -- his first album in six years.",
+      "genres": ["Afro-Cosmic", "Percussion", "Psychedelic"],
+      "bio": "\"Lébou\" (October 23, 2026, Multi Culti, cat. MCLP015) is Italian percussionist Umberto Vitiello's first album in six years, drawing on time spent in a Lébou fishing community near Dakar, Senegal -- eight tracks mixed by Donato Dozzy, with Olympia Ndiaye featured on the title track.",
+      "why_listen": "Densely layered Afro-cosmic percussion and psychedelic electronics -- a good organic, rhythm-forward change of texture in a set.",
+      "links": {
+        "bandcamp": "https://multiculti.bandcamp.com/album/l-bou"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://multiculti.bandcamp.com/album/l-bou",
+      "release": {
+        "title": "Lébou",
+        "release_type": "album",
+        "date": "2026-10-23"
+      }
+    }
+  ]
+}

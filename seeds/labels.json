@@ -1334,5 +1334,18 @@
     ],
     "links": {},
     "notes": "Label behind MJ Nebreda's Pussy Pop single."
+  },
+  {
+    "name": "Tectonic Recordings",
+    "source": "discovered",
+    "genres": [
+      "Bass",
+      "Dubstep",
+      "UK Funky"
+    ],
+    "links": {
+      "bandcamp": "https://tectonicrecordings.bandcamp.com"
+    },
+    "notes": "Pinch's long-running bass/dubstep label."
   }
 ]
