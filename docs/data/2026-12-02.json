@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-02",
+  "picks": [
+    {
+      "name": "Sam Binga & Fracture",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Both already in your library. Pineapple Records already seeded. Second Binga/Fracture collaboration on the label, following the earlier \"Trippin'\" EP.",
+      "genres": ["Bass", "Drum and Bass", "Jungle"],
+      "bio": "\"Bad Operation EP\" (November 20, 2026, Pineapple Records) pairs Bristol producers Sam Binga and Fracture on two tracks -- \"Bad Operation\" and \"Cuvier\" -- their second outing together on Binga's own label.",
+      "why_listen": "Sharp, bass-forward club production from two of UK bass music's most consistent collaborators -- good for a punchy, rhythmically sharp stretch of a set.",
+      "links": {
+        "bandcamp": "https://fracture.bandcamp.com/album/bad-operation-ep"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://fracture.bandcamp.com/album/bad-operation-ep",
+      "release": {
+        "title": "Bad Operation EP",
+        "release_type": "EP",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "name": "Skee Mask",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- Ilian Tape. Part of his numbered Ilian Skee Series EP run, at entry ISS013.",
+      "genres": ["Techno", "Ambient Techno", "Experimental"],
+      "bio": "\"Peacemanagement\" (November 26, 2026, Ilian Tape, cat. ISS013) is a three-track EP from Munich producer Bryan Muller, aka Skee Mask -- \"Porta Capuana,\" \"Messedub\" and \"Drifting In Slow Mo\" -- a return to his spiritual home label with ethereal cuts aimed at early-morning dancefloors.",
+      "why_listen": "Ethereal, bass-heavy experimental techno built for sunrise sets -- a strong pick for a set's more atmospheric, late-night-into-morning stretch.",
+      "links": {
+        "bandcamp": "https://iliantape.bandcamp.com/album/iss013-peacemanagement"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://iliantape.bandcamp.com/album/iss013-peacemanagement",
+      "release": {
+        "title": "Peacemanagement",
+        "release_type": "EP",
+        "date": "2026-11-26"
+      }
+    }
+  ]
+}

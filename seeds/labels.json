@@ -1347,5 +1347,18 @@
       "bandcamp": "https://tectonicrecordings.bandcamp.com"
     },
     "notes": "Pinch's long-running bass/dubstep label."
+  },
+  {
+    "name": "Ilian Tape",
+    "source": "discovered",
+    "genres": [
+      "Techno",
+      "Ambient Techno",
+      "Experimental"
+    ],
+    "links": {
+      "bandcamp": "https://iliantape.bandcamp.com"
+    },
+    "notes": "Munich label run by Zenker Brothers; home of Skee Mask."
   }
 ]
