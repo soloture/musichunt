@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "picks": [
+    {
+      "name": "Atrice",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Ilian Tape already seeded (as of yesterday's Skee Mask pick). New artist discovery -- their debut album for the label, following 2021's \"Q\" and 2024's \"Multiplex\" EPs.",
+      "genres": ["Dub Techno", "UK Bass", "Breakbeat"],
+      "bio": "\"Default Settings\" (October 29, 2026, Ilian Tape, cat. ITLP24) is the debut album from Atrice, a Zurich duo of composers and sound designers who co-founded the MIRAS collective -- twelve tracks of dubbed-out bass music moving between UK bass, techno and breakbeat.",
+      "why_listen": "Dubbed-out, low-end-heavy bass music with a sound-design-forward touch -- good for a set's more exploratory, bass-weighted stretch.",
+      "links": {
+        "bandcamp": "https://iliantape.bandcamp.com/album/itlp24-default-settings"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://iliantape.bandcamp.com/album/itlp24-default-settings",
+      "release": {
+        "title": "Default Settings",
+        "release_type": "album",
+        "date": "2026-10-29"
+      }
+    }
+  ]
+}
