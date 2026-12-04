@@ -1360,5 +1360,18 @@
       "bandcamp": "https://iliantape.bandcamp.com"
     },
     "notes": "Munich label run by Zenker Brothers; home of Skee Mask."
+  },
+  {
+    "name": "Mad Decent",
+    "source": "discovered",
+    "genres": [
+      "Dance",
+      "Pop",
+      "Bass"
+    ],
+    "links": {
+      "bandcamp": "https://maddecent.bandcamp.com"
+    },
+    "notes": "Diplo's long-running label."
   }
 ]

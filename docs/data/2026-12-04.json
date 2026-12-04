@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "picks": [
+    {
+      "name": "Ekkel",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Kalahari Oyster Cult already seeded. New artist discovery -- his debut album for the label.",
+      "genres": ["Progressive Trance", "Acid", "Breakbeat"],
+      "bio": "\"Me & The Ghost\" (November 13, 2026, Kalahari Oyster Cult, cat. OYSTER81) is the debut album from Ekkel, the alias of Oslo producer Teo Bachs Larsen, co-founder of Norway's Uteklubb rave collective and its UTE.REC label -- six tracks spanning acid, breakbeat and techno, closing with the title cut.",
+      "why_listen": "Prog-leaning acid and breakbeat from a Norwegian rave-scene co-founder, on an Amsterdam label known for leftfield dance records -- a good pick for a set's trippier, groove-forward stretch.",
+      "links": {
+        "bandcamp": "https://kalaharioystercult.bandcamp.com/album/me-the-ghost"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://kalaharioystercult.bandcamp.com/album/me-the-ghost",
+      "release": {
+        "title": "Me & The Ghost",
+        "release_type": "album",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "name": "Diplo",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- Mad Decent. Second track from a companion project tied to his Run Club event series, following \"Let Me Cook\" with A$AP Ferg.",
+      "genres": ["Dance", "Pop", "Bass"],
+      "bio": "\"Keep Your Head Up\" (November 9, 2026, Mad Decent, cat. MAD684S2) is a two-track Diplo release pairing the title cut with \"Let Me Cook\" featuring A$AP Ferg -- part of a companion project tied to his Run Club event series, premiered live at the sold-out LA installment on November 8.",
+      "why_listen": "Big-room, crowd-ready dance-pop from a reliably high-energy source -- useful for a peak-time or mainstream-leaning moment in a set.",
+      "links": {
+        "bandcamp": "https://diplo.bandcamp.com/album/keep-your-head-up"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://diplo.bandcamp.com/album/keep-your-head-up",
+      "release": {
+        "title": "Keep Your Head Up",
+        "release_type": "single",
+        "date": "2026-11-09"
+      }
+    }
+  ]
+}
