@@ -1373,5 +1373,18 @@
       "bandcamp": "https://maddecent.bandcamp.com"
     },
     "notes": "Diplo's long-running label."
+  },
+  {
+    "name": "M.A.D Records",
+    "source": "discovered",
+    "genres": [
+      "Deep House",
+      "Balearic House",
+      "Tech House"
+    ],
+    "links": {
+      "bandcamp": "https://madrecords.bandcamp.com"
+    },
+    "notes": "House label; released Asa Tate's Feel So Good EP (MAD020)."
   }
 ]

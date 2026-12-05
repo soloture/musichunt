@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "picks": [
+    {
+      "name": "Supersilent",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Smalltown Supersound already seeded. New artist discovery -- their first album since 2018's \"14.\"",
+      "genres": ["Electronic", "Experimental", "Free Improvisation"],
+      "bio": "\"15\" (December 4, 2026, Smalltown Supersound) is the Norwegian trio's first album since 2018's \"14\" -- Arve Henriksen (trumpet, voice), Ståle Storløkken (keyboards) and Helge Sten (electronics, aka Deathprod), improvising across a gatefold double LP recorded at Oslo's Victoria jazz venue.",
+      "why_listen": "Hushed, texturally rich improvised electronics and trumpet -- a strong pick for a set's most atmospheric, exploratory stretch.",
+      "links": {
+        "bandcamp": "https://smalltownsupersoundofficial.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://smalltownsupersoundofficial.bandcamp.com",
+      "release": {
+        "title": "15",
+        "release_type": "album",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Asa Tate",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Already in your library (prior pick: \"Andromeda\" on Rhythm Section International). New label discovery -- M.A.D Records.",
+      "genres": ["Deep House", "Balearic House", "Tech House"],
+      "bio": "\"Feel So Good EP\" (November 27, 2026, M.A.D Records, cat. MAD020) is a four-track EP from London producer Asa Tate (formerly Tech Support) -- \"Feel So Good,\" \"You've Got Mine,\" \"Bok Choy\" and \"UFO\" -- mature deep house drawing on Chicago and 90s Italian dream-house lineage.",
+      "why_listen": "Warm, dream-house-leaning deep house with Balearic and tech-house touches -- good for a set's sunset or warm-up stretch.",
+      "links": {
+        "bandcamp": "https://asatate-techsupport.bandcamp.com/album/feel-so-good-ep"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://asatate-techsupport.bandcamp.com/album/feel-so-good-ep",
+      "release": {
+        "title": "Feel So Good EP",
+        "release_type": "EP",
+        "date": "2026-11-27"
+      }
+    }
+  ]
+}
