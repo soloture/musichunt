@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "picks": [
+    {
+      "name": "Kassian",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Dekmantel already seeded. New artist discovery -- their Dekmantel debut, following the earlier album \"Channels.\"",
+      "genres": ["Techno", "UK Bass", "Garage"],
+      "bio": "\"Still Moving\" (December 4, 2026, Dekmantel, cat. DKMNTL120) is the Dekmantel debut from Kassian, the London duo of Warren Cummings and Joe Danvers -- four tracks (\"You,\" \"Kulira,\" \"Stray,\" \"Glasswork\") of precise techno drawing on UK bass, garage and breakbeat, more club-focused than their earlier album \"Channels.\"",
+      "why_listen": "Tight, bass-inflected techno built for the club -- a good pick for a set's driving, rhythmically sharp stretch.",
+      "links": {
+        "bandcamp": "https://kassiansound.bandcamp.com/album/still-moving"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://kassiansound.bandcamp.com/album/still-moving",
+      "release": {
+        "title": "Still Moving",
+        "release_type": "EP",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Jeff Mills",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Already in your library (prior pick: \"The Trip To Vega\" on Axis). Distinct release -- four previously unheard tracks recorded in 1995, only now mastered and issued. No Bandcamp page found; linking Axis Records' own store.",
+      "genres": ["Techno"],
+      "bio": "\"Gamma Rays (c.1995)\" (October 30, 2026, Axis Records, cat. AX131) collects four Jeff Mills tracks recorded in 1995 for a Liquid Room Tokyo DJ mix -- finalized to reel-to-reel tape at the time and unheard since, now mastered and released for the first time.",
+      "why_listen": "Vintage, unreleased Jeff Mills techno from the mid-90s, newly surfaced -- a rare chance to hear a lost piece of his catalogue in a set.",
+      "links": {
+        "website": "https://www.axisrecords.com/product/jeff-mills-gamma-rays-c-1995"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://www.axisrecords.com/product/jeff-mills-gamma-rays-c-1995",
+      "release": {
+        "title": "Gamma Rays (c.1995)",
+        "release_type": "EP",
+        "date": "2026-10-30"
+      }
+    }
+  ]
+}
