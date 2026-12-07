@@ -1386,5 +1386,18 @@
       "bandcamp": "https://madrecords.bandcamp.com"
     },
     "notes": "House label; released Asa Tate's Feel So Good EP (MAD020)."
+  },
+  {
+    "name": "LPLX",
+    "source": "discovered",
+    "genres": [
+      "Experimental Electronic",
+      "IDM",
+      "Ambient"
+    ],
+    "links": {
+      "bandcamp": "https://lapalux.bandcamp.com"
+    },
+    "notes": "Lapalux's (Stuart Howard) own self-released imprint."
   }
 ]

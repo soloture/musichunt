@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "picks": [
+    {
+      "name": "Various Artists",
+      "type": "label",
+      "source_type": "label_watch",
+      "source_note": "New compilation on Dark Entries. Second volume in the Deep Entries series, distinct from the label's earlier \"Endangered Species Vol. 2\" archival comp.",
+      "genres": ["Hi-NRG", "Electrowave", "Synth-Pop", "Industrial"],
+      "bio": "\"Deep Entries Volume 2: Gay Electronic Excursions 1981-1993\" (December 4, 2026, Dark Entries, cat. DE-369) is the label's second dig into overlooked gay electronic music history -- ten tracks spanning electrowave, Hi-NRG, synth-pop and experimental electronics, from Joseph Victor Sieger, Borghesia, Almodóvar & McNamara and others.",
+      "why_listen": "A genuinely new archival document of queer dancefloor and bedroom-electronic history from the early-80s through early-90s -- good crate-digging source material for a set's stranger, more obscure corners.",
+      "links": {
+        "bandcamp": "https://darkentriesrecords.bandcamp.com/album/v-a-deep-entries-volume-2-gay-electronic-excursions-1981-1993"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://darkentriesrecords.bandcamp.com/album/v-a-deep-entries-volume-2-gay-electronic-excursions-1981-1993",
+      "release": {
+        "title": "Deep Entries Volume 2: Gay Electronic Excursions 1981-1993",
+        "release_type": "compilation",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Lapalux",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist/label discovery -- self-released on his own LPLX imprint, distinct from his earlier Brainfeeder releases (Nostalchic, Ruinism, Amnioverse).",
+      "genres": ["Experimental Electronic", "IDM", "Ambient"],
+      "bio": "\"And in that dirt we glow forever green\" (November 6, 2026, LPLX) is a four-track EP from Essex producer Stuart Howard, aka Lapalux -- his first EP since 2025's \"On The Grid,\" self-released on his own label after a run of albums on Brainfeeder.",
+      "why_listen": "Hazy, abstract electronic textures with an IDM and ambient edge -- a good pick for a set's downtempo, headier stretch.",
+      "links": {
+        "bandcamp": "https://lapalux.bandcamp.com/album/and-in-that-dirt-we-glow-forever-green"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://lapalux.bandcamp.com/album/and-in-that-dirt-we-glow-forever-green",
+      "release": {
+        "title": "And in that dirt we glow forever green",
+        "release_type": "EP",
+        "date": "2026-11-06"
+      }
+    }
+  ]
+}
