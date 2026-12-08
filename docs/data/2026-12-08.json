@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-08",
+  "picks": [
+    {
+      "name": "Burial",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery -- Hyperdub already seeded. Surprise release, no rollout or teaser; his first new music of 2026, following 2025's \"Comafields / Imaginary Festival.\"",
+      "genres": ["UK Bass", "Ambient", "Dubstep"],
+      "bio": "\"Shy Occult / Laters\" (December 4, 2026, Hyperdub) is a surprise two-track release from Burial -- nearly 28 minutes total, with no announcement beforehand -- continuing his long run of hazy, rain-slicked UK bass and ambient-adjacent productions for the label.",
+      "why_listen": "Burial's signature hazy, melancholic bass atmospherics -- long-form, immersive tracks well suited to a set's late-night, introspective stretch.",
+      "links": {
+        "bandcamp": "https://burial.bandcamp.com/album/shy-occult"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://burial.bandcamp.com/album/shy-occult",
+      "release": {
+        "title": "Shy Occult / Laters",
+        "release_type": "single",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Chip E.",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- Still Music. Archival release of previously unreleased vault material from Chicago house's early years.",
+      "genres": ["Chicago House", "House"],
+      "bio": "\"The Architect Of House - Chicago 1984-88. Volume 2: Unreleased Jack\" (November 6, 2026, Still Music, cat. STILLMDLP019) collects nine previously unreleased tracks and alternate mixes from Chicago house pioneer Chip E., aka the \"Godfather Of House Music\" -- including a Frankie Knuckles mix of \"Like This\" and unheard versions of \"Time to Jack.\"",
+      "why_listen": "Raw, foundational Chicago house from the genre's formative years, newly surfaced -- good source material for a set's house-history, crate-digger stretch.",
+      "links": {
+        "bandcamp": "https://still-music.bandcamp.com/album/the-architect-of-house-chicago-1984-88-volume-2-unreleased-jack"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://still-music.bandcamp.com/album/the-architect-of-house-chicago-1984-88-volume-2-unreleased-jack",
+      "release": {
+        "title": "The Architect Of House - Chicago 1984-88. Volume 2: Unreleased Jack",
+        "release_type": "compilation",
+        "date": "2026-11-06"
+      }
+    }
+  ]
+}

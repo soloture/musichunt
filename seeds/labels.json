@@ -1399,5 +1399,17 @@
       "bandcamp": "https://lapalux.bandcamp.com"
     },
     "notes": "Lapalux's (Stuart Howard) own self-released imprint."
+  },
+  {
+    "name": "Still Music",
+    "source": "discovered",
+    "genres": [
+      "Chicago House",
+      "House"
+    ],
+    "links": {
+      "bandcamp": "https://still-music.bandcamp.com"
+    },
+    "notes": "Reissue/archival label; released Chip E.'s Architect Of House series."
   }
 ]
