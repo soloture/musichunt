@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "picks": [
+    {
+      "name": "Accident du Travail",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "The Trilogy Tapes already seeded. New artist discovery.",
+      "genres": ["Drone", "Ambient", "Experimental"],
+      "bio": "\"Albi Tapes\" (December 4, 2026, The Trilogy Tapes) documents a residency at Albi's GMEA, recorded and mixed in the Eglise Sainte-Madeleine using the church's instruments and natural reverb -- nine syrupy, future-ancient drone duets from the French duo.",
+      "why_listen": "Deep, reverb-soaked drone built from a real church space -- a good pick for a set's most spacious, meditative opening or closing stretch.",
+      "links": {
+        "bandcamp": "https://thetrilogytapes.bandcamp.com/album/albi-tapes"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://thetrilogytapes.bandcamp.com/album/albi-tapes",
+      "release": {
+        "title": "Albi Tapes",
+        "release_type": "album",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Sam Crowe",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Eglo Records already seeded (via Alex Nut picks). New artist discovery -- his first album under his own name since 2013.",
+      "genres": ["Broken Beat", "Soul", "Jazz", "Downtempo"],
+      "bio": "\"Heart/Space\" (November 13, 2026, Eglo Records, cat. EGLO102) is keyboardist/producer Sam Crowe's first album under his own name since 2013 -- known for his keys and Moog work on Lianne La Havas's self-titled album, here stepping out with a broken-beat-and-soul-rooted solo record.",
+      "why_listen": "Warm, musician-led broken beat and soul-jazz from a deeply credentialed session player stepping into the spotlight -- good for a set's smoother, groove-first stretch.",
+      "links": {
+        "bandcamp": "https://eglorecords.bandcamp.com/album/heart-space"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://eglorecords.bandcamp.com/album/heart-space",
+      "release": {
+        "title": "Heart/Space",
+        "release_type": "album",
+        "date": "2026-11-13"
+      }
+    }
+  ]
+}
