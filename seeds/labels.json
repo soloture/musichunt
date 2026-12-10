@@ -1411,5 +1411,31 @@
       "bandcamp": "https://still-music.bandcamp.com"
     },
     "notes": "Reissue/archival label; released Chip E.'s Architect Of House series."
+  },
+  {
+    "name": "UTTU",
+    "source": "discovered",
+    "genres": [
+      "Footwork",
+      "Experimental",
+      "Electronic"
+    ],
+    "links": {
+      "bandcamp": "https://foodman.bandcamp.com"
+    },
+    "notes": "Label associated with Foodman's live-set-derived releases."
+  },
+  {
+    "name": "THEORACLE",
+    "source": "discovered",
+    "genres": [
+      "House",
+      "Tech House",
+      "Deep House"
+    ],
+    "links": {
+      "bandcamp": "https://theokottis.bandcamp.com"
+    },
+    "notes": "Theo Kottis's own label, launched 2026."
   }
 ]

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "picks": [
+    {
+      "name": "Foodman",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- UTTU, his return to the imprint following his Hyperdub album \"HIKARIGASASHIKOMU.\"",
+      "genres": ["Footwork", "Experimental", "Electronic"],
+      "bio": "\"Hebi EP\" (November 27, 2026, UTTU) collects four excerpts from Foodman's regular live sets -- \"Hebi,\" \"Apesen,\" \"Cha Cha\" and \"Kakashi\" -- all made using just one Korg Electribe SX.",
+      "why_listen": "Raw, hardware-jammed footwork-adjacent electronics, more live-set-feeling than his recent studio album -- good for a set's looser, more improvisational stretch.",
+      "links": {
+        "bandcamp": "https://foodman.bandcamp.com/album/hebi-ep"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://foodman.bandcamp.com/album/hebi-ep",
+      "release": {
+        "title": "Hebi EP",
+        "release_type": "EP",
+        "date": "2026-11-27"
+      }
+    },
+    {
+      "name": "Theo Kottis",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- THEORACLE, his own label, launched 2026. Second release on it after August's \"Pressure EP.\"",
+      "genres": ["House", "Tech House", "Deep House"],
+      "bio": "\"Bassfunk\" (November 27, 2026, THEORACLE, cat. TO002D) is the second release on Edinburgh-born, Dekmantel/Palms Trax-affiliated producer Theo Kottis's own label -- a two-track EP including \"Let The Beat Control.\"",
+      "why_listen": "Sturdy, groove-first house from a Sub Club-rooted producer with festival-stage pedigree -- a reliable pick for a set's mid-energy house stretch.",
+      "links": {
+        "bandcamp": "https://theokottis.bandcamp.com/album/bassfunk"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://theokottis.bandcamp.com/album/bassfunk",
+      "release": {
+        "title": "Bassfunk",
+        "release_type": "EP",
+        "date": "2026-11-27"
+      }
+    }
+  ]
+}
