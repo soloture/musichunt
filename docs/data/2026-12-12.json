@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "picks": [
+    {
+      "name": "Various Artists",
+      "type": "label",
+      "source_type": "similar",
+      "source_note": "New label discovery -- Kompakt. Distinct from the earlier Sascha Funke \"Planes In Reverse\" pick on the same label. 27th edition of the label's long-running annual ambient series.",
+      "genres": ["Ambient", "Drone", "Minimal"],
+      "bio": "\"Pop Ambient 2027\" (December 4, 2026, Kompakt, cat. KOM512) is the 27th edition of the label's long-running annual ambient compilation -- fifteen tracks from Kenneth James Gibson, IPI, Blank Gloss, Leandro Fresco & Thore Pfeiffer and others, plus a continuous mix.",
+      "why_listen": "A reliable yearly snapshot of refined, melodic ambient and drone -- good source material for a set's opening or closing stretch.",
+      "links": {
+        "bandcamp": "https://kompakt.bandcamp.com/album/pop-ambient-2027"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://kompakt.bandcamp.com/album/pop-ambient-2027",
+      "release": {
+        "title": "Pop Ambient 2027",
+        "release_type": "compilation",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Konduku",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Nous'klaer Audio already seeded. New artist discovery -- next entry in his ongoing multi-part release series on the label.",
+      "genres": ["Techno"],
+      "bio": "\"Epe / Spiracle\" (December 11, 2026, Nous'klaer Audio, cat. NOUS053) is a two-track 12\" from Dutch producer Konduku -- the latest chapter in a multi-part release series on the Rotterdam label, following releases including \"Kiran\" and a detour to Bristol's Idle Hands with the \"Lila\" EP.",
+      "why_listen": "Fresh-out-today Dutch techno from a producer with a deep, consistent catalogue on one label -- a solid pick for a set's driving mid-section.",
+      "links": {
+        "bandcamp": "https://nousklaer.bandcamp.com/album/epe-spiracle"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://nousklaer.bandcamp.com/album/epe-spiracle",
+      "release": {
+        "title": "Epe / Spiracle",
+        "release_type": "EP",
+        "date": "2026-12-11"
+      }
+    }
+  ]
+}
