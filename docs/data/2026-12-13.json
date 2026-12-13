@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "picks": [
+    {
+      "name": "Interchain",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- L.I.E.S. already seeded. Debut on the label; thin bio available, disclosed per usual practice. Another dry research day for a second pick.",
+      "genres": ["No Wave", "Electronic", "House"],
+      "bio": "\"In My Apartment\" (November 24, 2026, L.I.E.S., cat. LIES-231) is a nine-track debut album from Interchain -- angular electronic no wave with track titles (\"Zhulebino,\" \"Vakhta,\" \"Khovrino,\" \"Chertanovo\") suggesting a Moscow-area frame of reference. I couldn't confirm a fuller artist biography via search.",
+      "why_listen": "Angular, no-wave-inflected electronic production on a reliably interesting label -- good for a set's stranger, more textural stretch.",
+      "links": {
+        "bandcamp": "https://liesrecords.bandcamp.com/album/in-my-apartment"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://liesrecords.bandcamp.com/album/in-my-apartment",
+      "release": {
+        "title": "In My Apartment",
+        "release_type": "album",
+        "date": "2026-11-24"
+      }
+    }
+  ]
+}
