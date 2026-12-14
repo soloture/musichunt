@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "name": "Malik Hendricks",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library (UKHouse playlist). New label discovery -- Vibes and Pepper Records. Distinct from his earlier \"Stretching EP\" pick on Flat White Records. Exact release-page slug unconfirmable via search, so the purchase link points to his confirmed-live Bandcamp root.",
+      "genres": ["Deep House", "Broken Beat"],
+      "bio": "\"Ten Toes Down EP\" (November 10, 2026, Vibes and Pepper Records, cat. VP015) is a five-track EP -- \"Hyper Thesis,\" \"Ten Toes Down,\" \"Steel Man,\" \"Mint Suede Monks,\" and a Kai Alce remix of the latter -- moving through deep house, broken beat and soulful, percussive rhythms.",
+      "why_listen": "Soulful, percussion-forward deep house with a strong Kai Alce remix to close -- good for a set's warmer, groove-first stretch.",
+      "links": {
+        "bandcamp": "https://malikhendricks.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://malikhendricks.bandcamp.com",
+      "release": {
+        "title": "Ten Toes Down EP",
+        "release_type": "EP",
+        "date": "2026-11-10"
+      }
+    }
+  ]
+}

@@ -1437,5 +1437,17 @@
       "bandcamp": "https://theokottis.bandcamp.com"
     },
     "notes": "Theo Kottis's own label, launched 2026."
+  },
+  {
+    "name": "Vibes and Pepper Records",
+    "source": "discovered",
+    "genres": [
+      "Deep House",
+      "Broken Beat"
+    ],
+    "links": {
+      "bandcamp": "https://malikhendricks.bandcamp.com"
+    },
+    "notes": "Released Malik Hendricks' Ten Toes Down EP (VP015)."
   }
 ]
