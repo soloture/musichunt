@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "picks": [
+    {
+      "name": "Sansibar",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- mitic records' debut release, a vinyl-only new label. Exact release-page link unconfirmable via search (no Bandcamp page found for this release), so the purchase link points to Sansibar's confirmed-live Bandcamp root.",
+      "genres": ["Electro", "Techno"],
+      "bio": "\"Presion Atlantica\" (December 15, 2026, mitic records, cat. MIT001) pairs Sansibar with Z@P on a four-track 12\" -- \"Nag Nag,\" \"Selka Seinaa Vasten,\" \"Jungle Keepers\" and \"Alt 5\" -- the debut release for the new Punta del Este, Uruguay-based label.",
+      "why_listen": "Fresh-out-today electro from an artist already in your rotation, on a brand-new label worth tracking from its first release.",
+      "links": {
+        "bandcamp": "https://sansibar.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://sansibar.bandcamp.com",
+      "release": {
+        "title": "Presion Atlantica",
+        "release_type": "EP",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "name": "Alchemical Sisters",
+      "type": "artist",
+      "source_type": "associated",
+      "source_note": "New project discovery -- Eris Drew and Octo Octa's joint act, distinct from either's solo work already in your seeds. Interdimensional Transmissions already seeded.",
+      "genres": ["Acid", "Big Beat", "Psychedelic Techno"],
+      "bio": "\"Alchemical Sisters\" (October 19, 2026, Interdimensional Transmissions, cat. IT 57) is the self-titled debut double album from the duo project of Eris Drew and Octo Octa -- psychedelic chaos, acid rollers and big beat channeled through hardware instruments.",
+      "why_listen": "Warm, hardware-driven acid and big beat from two of the scene's most beloved artists working together for the first time -- good for a euphoric, texturally rich stretch of a set.",
+      "links": {
+        "bandcamp": "https://alchemicalsisters.bandcamp.com/album/alchemical-sisters-it-57"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://alchemicalsisters.bandcamp.com/album/alchemical-sisters-it-57",
+      "release": {
+        "title": "Alchemical Sisters",
+        "release_type": "album",
+        "date": "2026-10-19"
+      }
+    }
+  ]
+}

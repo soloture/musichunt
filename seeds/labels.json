@@ -1449,5 +1449,17 @@
       "bandcamp": "https://malikhendricks.bandcamp.com"
     },
     "notes": "Released Malik Hendricks' Ten Toes Down EP (VP015)."
+  },
+  {
+    "name": "mitic records",
+    "source": "discovered",
+    "genres": [
+      "Electro",
+      "Techno"
+    ],
+    "links": {
+      "bandcamp": "https://sansibar.bandcamp.com"
+    },
+    "notes": "New label from Punta del Este, Uruguay; debut release Sansibar & Z@P's Presion Atlantica (MIT001)."
   }
 ]
