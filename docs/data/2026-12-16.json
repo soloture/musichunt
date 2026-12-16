@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-16",
+  "picks": [
+    {
+      "name": "upsammy",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "Already in your seeds (Dekmantel/PAN roster research, Eerie Enterprise pick). New artist discovery -- first collaboration with Martyna Basta, self-released.",
+      "genres": ["Ambient", "Experimental", "Drone"],
+      "bio": "\"Metal from the Earth\" (December 4, 2026, self-released) is a self-released single from Dutch producer upsammy and Polish artist Martyna Basta -- a track the two made together, mastered by Isabel Schroer.",
+      "why_listen": "A quiet, textural collaboration between two distinctive experimental voices -- good for a set's most intimate, headphones-first moment.",
+      "links": {
+        "bandcamp": "https://upsammy.bandcamp.com/track/metal-from-the-earth"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://upsammy.bandcamp.com/track/metal-from-the-earth",
+      "release": {
+        "title": "Metal from the Earth",
+        "release_type": "single",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Operator",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Ilian Tape already seeded. New artist discovery.",
+      "genres": ["Techno", "Electro"],
+      "bio": "\"Island Nights\" (December 10, 2026, Ilian Tape, cat. IT082) is a four-track 12\" from Operator (Rich Jones) -- \"Starkly,\" \"Electrode Potential,\" \"Full Moon Jam\" and \"Tortoise\" -- stark, full-moon-jam techno and electro on 180g vinyl.",
+      "why_listen": "Fresh-out-this-week, stripped-down techno and electro from a reliable label -- a solid pick for a set's driving, late-night stretch.",
+      "links": {
+        "bandcamp": "https://iliantape.bandcamp.com/album/it082-island-nights"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://iliantape.bandcamp.com/album/it082-island-nights",
+      "release": {
+        "title": "Island Nights",
+        "release_type": "EP",
+        "date": "2026-12-10"
+      }
+    }
+  ]
+}

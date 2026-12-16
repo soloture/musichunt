@@ -8330,5 +8330,32 @@
     "playlists": [],
     "track_count": 0,
     "notes": "Joint project of Eris Drew and Octo Octa, both already in seeds individually."
+  },
+  {
+    "name": "Martyna Basta",
+    "source": "discovered",
+    "genres": [
+      "Ambient",
+      "Experimental",
+      "Drone"
+    ],
+    "labels": [],
+    "playlists": [],
+    "track_count": 0,
+    "notes": "Polish experimental/ambient artist; collaborated with upsammy on Metal from the Earth."
+  },
+  {
+    "name": "Operator",
+    "source": "discovered",
+    "genres": [
+      "Techno",
+      "Electro"
+    ],
+    "labels": [
+      "Ilian Tape"
+    ],
+    "playlists": [],
+    "track_count": 0,
+    "notes": "Rich Jones; Island Nights (IT082) is his Ilian Tape debut."
   }
 ]
