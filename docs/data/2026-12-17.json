@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "picks": [
+    {
+      "name": "Felipe Gordon",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Star Creature already seeded. New artist discovery -- a project years in the making between the label and the Colombian producer.",
+      "genres": ["Deep House", "House"],
+      "bio": "\"The Multicolor EP\" (November 1, 2026, Star Creature, cat. SC1280) is a four-track EP from Colombian producer Felipe Gordon -- \"I Know, You Know,\" \"Love, No Control,\" \"Nine Lives\" (with Black Loops and Life On Planets) and \"Hear Me Out\" (with Daniel Andres) -- a project that took shape over nearly a decade.",
+      "why_listen": "Warm, soulful deep house with strong featured vocal turns -- good for a set's groove-forward, feel-good stretch.",
+      "links": {
+        "bandcamp": "https://felipegordon.bandcamp.com/album/the-multicolor-ep"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://felipegordon.bandcamp.com/album/the-multicolor-ep",
+      "release": {
+        "title": "The Multicolor EP",
+        "release_type": "EP",
+        "date": "2026-11-01"
+      }
+    },
+    {
+      "name": "Ninos Du Brasil",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Multi Culti already seeded. New artist discovery.",
+      "genres": ["Afro-Cosmic", "Percussion", "Dance"],
+      "bio": "\"Ordem Micelial\" (December 4, 2026, Multi Culti, cat. MCLP016) is an eight-track album from Italian percussion duo Ninos Du Brasil -- \"Esporos Dancam,\" \"Vermelho E Branco,\" \"Gira Tudo Arig\" among them -- mixed by Luigi Pianezzola.",
+      "why_listen": "Dense, percussion-driven dance music with an Afro-cosmic edge -- a good rhythm-forward change of texture in a set.",
+      "links": {
+        "bandcamp": "https://ninosdubrasil.bandcamp.com/album/ordem-micelial"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://ninosdubrasil.bandcamp.com/album/ordem-micelial",
+      "release": {
+        "title": "Ordem Micelial",
+        "release_type": "album",
+        "date": "2026-12-04"
+      }
+    }
+  ]
+}
