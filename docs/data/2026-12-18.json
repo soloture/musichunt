@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18",
+  "picks": [
+    {
+      "name": "Various Artists",
+      "type": "label",
+      "source_type": "similar",
+      "source_note": "New compilation on Freerange Records (already seeded from an earlier Soul Clap pick, distinct release). Box set collecting the label's 30th-anniversary singles series.",
+      "genres": ["House", "Deep House", "Funk"],
+      "bio": "\"30 Years Of Freerange\" (December 4, 2026, Freerange Records, cat. FRBOXSET03) is a 5x12\" deluxe box set collecting the label's full 30th-anniversary series -- 30 tracks from 30 artists including Josh Wink, Fred Everything, Atjazz and Fouk, plus a USB stick with 50 bonus tracks.",
+      "why_listen": "A sprawling, career-spanning snapshot of one of house music's longest-running labels -- deep source material across many moods and tempos.",
+      "links": {
+        "bandcamp": "https://freerangerecords.bandcamp.com/album/30-years-of-freerange"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://freerangerecords.bandcamp.com/album/30-years-of-freerange",
+      "release": {
+        "title": "30 Years Of Freerange",
+        "release_type": "compilation",
+        "date": "2026-12-04"
+      }
+    }
+  ]
+}
