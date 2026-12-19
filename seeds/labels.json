@@ -1461,5 +1461,29 @@
       "bandcamp": "https://sansibar.bandcamp.com"
     },
     "notes": "New label from Punta del Este, Uruguay; debut release Sansibar & Z@P's Presion Atlantica (MIT001)."
+  },
+  {
+    "name": "Rekids",
+    "source": "discovered",
+    "genres": [
+      "House",
+      "Techno"
+    ],
+    "links": {
+      "bandcamp": "https://rekids.bandcamp.com"
+    },
+    "notes": "Radio Slave's long-running house/techno label."
+  },
+  {
+    "name": "Beyond Tomorrow",
+    "source": "discovered",
+    "genres": [
+      "Deep House",
+      "House"
+    ],
+    "links": {
+      "bandcamp": "https://beyondtomorrow.bandcamp.com"
+    },
+    "notes": "Edinburgh deep house label."
   }
 ]

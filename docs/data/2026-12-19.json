@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-19",
+  "picks": [
+    {
+      "name": "Tiger Stripes",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Already in your library (prior pick: \"A Tiger Never Loses Its Stripes (Part 1)\" EP). Distinct, much larger release -- the full 15-track album compiling and expanding the preview EP series.",
+      "genres": ["House", "Electronic"],
+      "bio": "\"A Tiger Never Loses Its Stripes\" (December 4, 2026, Rekids, cat. REKIDS304) is Swedish producer Mikael Nordgren's sophomore album as Tiger Stripes, his first full-length in about two decades -- fifteen tracks spanning the EP series that previewed it, from \"Slow\" and \"Twelve\" through to closer \"Clocking.\"",
+      "why_listen": "Hypnotic, well-built house from a veteran producer's long-awaited full-length return -- deep, varied source material across a full album's worth of material.",
+      "links": {
+        "bandcamp": "https://rekids.bandcamp.com/album/a-tiger-never-loses-its-stripes"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://rekids.bandcamp.com/album/a-tiger-never-loses-its-stripes",
+      "release": {
+        "title": "A Tiger Never Loses Its Stripes",
+        "release_type": "album",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "name": "Trinidadian Deep",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- Beyond Tomorrow. First full EP for the label after a vinyl-only remix appearance in 2025.",
+      "genres": ["Deep House", "House"],
+      "bio": "\"Deep Selectors EP\" (November 13, 2026, Beyond Tomorrow, cat. BTM015) pairs two Trinidadian Deep originals -- \"Afro Spher\" and \"Dub Tekkas\" -- with remixes from Coflo and Craig Smith & Drummore, his first full EP for the Edinburgh label.",
+      "why_listen": "Warm, long-running deep house pedigree (the producer's catalogue dates back to 2006) with strong remix support -- reliable groove tools for a set's warmer stretch.",
+      "links": {
+        "bandcamp": "https://beyondtomorrow.bandcamp.com/album/deep-selectors-ep-vinyl-only"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://beyondtomorrow.bandcamp.com/album/deep-selectors-ep-vinyl-only",
+      "release": {
+        "title": "Deep Selectors EP",
+        "release_type": "EP",
+        "date": "2026-11-13"
+      }
+    }
+  ]
+}
