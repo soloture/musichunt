@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "picks": [
+    {
+      "name": "G-Zip",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Peach Discs already seeded. New artist discovery -- Stephen Howe's house-focused alias.",
+      "genres": ["House", "Deep House"],
+      "bio": "\"The Mystic Dog EP\" (November 13, 2026, Peach Discs, cat. PEACH030) is a four-track 12\" from G-Zip (Stephen Howe) -- \"Juiced (Monomania Mix),\" \"Missing Track,\" \"Talking About Drums\" and closer \"Mystic Dog,\" a wonky modular sequence over bashy drums.",
+      "why_listen": "Playful, modular-driven house with a loose, dubby touch -- good for a set's more exploratory house stretch.",
+      "links": {
+        "bandcamp": "https://peachdiscs.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://peachdiscs.bandcamp.com",
+      "release": {
+        "title": "The Mystic Dog EP",
+        "release_type": "EP",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "name": "Cabin Luv Affair",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist/label discovery -- MM Discos. Madrid-based disco/edits producer with a prolific run across several small labels (Cecille Records, Buenobuenodiscos, Infinite Pleasure). Exact release-page link unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root.",
+      "genres": ["Disco", "Edits", "Dance"],
+      "bio": "\"Two Seconds Intermission\" (November 6, 2026, MM Discos) is an EP from Madrid-based producer Cabin Luv Affair, known for a prolific run of disco edits and productions across labels including Cecille Records, Buenobuenodiscos and Infinite Pleasure.",
+      "why_listen": "Fun, edit-rooted disco from a prolific small-label regular -- good source material for a set's warmer, dancefloor-leaning stretch.",
+      "links": {
+        "bandcamp": "https://mmdiscos.bandcamp.com"
+      },
+      "bandcamp_embed": null,
+      "purchase_link": "https://mmdiscos.bandcamp.com",
+      "release": {
+        "title": "Two Seconds Intermission",
+        "release_type": "EP",
+        "date": "2026-11-06"
+      }
+    }
+  ]
+}
