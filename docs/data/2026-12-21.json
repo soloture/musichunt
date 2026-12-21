@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "picks": [
+    {
+      "name": "Polyswitch",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery -- Casablanca-based producer/label-owner on his own imprint Astrofever, featuring Steve Spacek (already in your library) and a DaM-Funk remix.",
+      "genres": ["Boogie", "Soul", "Electronic"],
+      "bio": "\"MINDOVERMATTER\" (December 11, 2026, Astrofever Records, cat. AFR004) is a six-track EP from Polyswitch, the recording project of Casablanca songwriter-producer, DJ and label owner Mouhcine Zouitina. It opens with \"Hold On\" featuring Steve Spacek on vocals, and includes a DaM-Funk remix of the title track alongside \"Phronesis 1,\" \"Phronesis 2\" and closer \"Max Olivar Nihilo.\" Recorded 2023-2026 across Paris, Los Angeles and Casablanca; mastered by Kassian Troyer at Dubplates & Mastering, Berlin.",
+      "why_listen": "Warm, boogie-rooted soul-electronic production with real vocal and remix pedigree (Spacek, DaM-Funk) -- a strong pick for a set's smoother, groove-led stretch.",
+      "links": { "bandcamp": "https://polyswitch.bandcamp.com/album/mindovermatter" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://polyswitch.bandcamp.com/album/mindovermatter",
+      "release": { "title": "MINDOVERMATTER", "release_type": "EP", "date": "2026-12-11" }
+    },
+    {
+      "name": "Fracture",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. Astrophonica (his own imprint, already noted in his seed entry) newly added to the labels list. Digital edition offers the mixtape's 17 Slow Mix tracks as standalone, DJ-friendly cuts alongside the two full mixes.",
+      "genres": ["Bass", "Drum and Bass", "Jungle"],
+      "bio": "\"Fracture Presents: Slow Astro, Vol. 5 & 6\" (November 13, 2026, Astrophonica) is a 17-track slowed-down, chopped-and-screwed mixtape built from all-new, exclusive edits and remixes of the Astrophonica back catalogue, featuring Sam Binga, Philip D Kick, Client_03, Tim Reaper, Nikki Nair, Sully, Neptune, LMajor, Damian's Ghost and Flobama among others, opening with \"Xtatic\" (Fracture & Sam Binga) and closing with \"Arclite\" (Flobama).",
+      "why_listen": "Slowed-down DnB/jungle edits with a chopped-and-screwed feel -- great source material for a set's half-time or more atmospheric stretch.",
+      "links": { "bandcamp": "https://fracture.bandcamp.com/album/fracture-presents-slow-astro-vol-5-6" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://fracture.bandcamp.com/album/fracture-presents-slow-astro-vol-5-6",
+      "release": { "title": "Fracture Presents: Slow Astro, Vol. 5 & 6", "release_type": "album", "date": "2026-11-13" }
+    }
+  ]
+}

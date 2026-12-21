@@ -1485,5 +1485,31 @@
       "bandcamp": "https://beyondtomorrow.bandcamp.com"
     },
     "notes": "Edinburgh deep house label."
+  },
+  {
+    "name": "Astrofever Records",
+    "source": "discovered",
+    "genres": [
+      "Boogie",
+      "Soul",
+      "Electronic"
+    ],
+    "links": {
+      "bandcamp": "https://polyswitch.bandcamp.com"
+    },
+    "notes": "Mouhcine Zouitina/Polyswitch's own Casablanca label, grown out of a monthly club night he started in 2011."
+  },
+  {
+    "name": "Astrophonica",
+    "source": "discovered",
+    "genres": [
+      "Bass",
+      "Drum and Bass",
+      "Jungle"
+    ],
+    "links": {
+      "bandcamp": "https://fracture.bandcamp.com"
+    },
+    "notes": "Fracture's own imprint, already noted in his artist seed entry."
   }
 ]
