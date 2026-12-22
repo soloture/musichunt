@@ -1511,5 +1511,18 @@
       "bandcamp": "https://fracture.bandcamp.com"
     },
     "notes": "Fracture's own imprint, already noted in his artist seed entry."
+  },
+  {
+    "name": "Honest Jon's Records",
+    "source": "discovered",
+    "genres": [
+      "House",
+      "Techno",
+      "Electronic"
+    ],
+    "links": {
+      "bandcamp": "https://kmos.bandcamp.com"
+    },
+    "notes": "London label/record shop with a long, eclectic catalogue; released Kassem Mosse's \"The End Of Everything.\""
   }
 ]

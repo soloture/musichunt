@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-22",
+  "picks": [
+    {
+      "name": "Tim Reaper",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery -- jungle producer lands on Up Ya Archives (already seeded, Nia Archives' label) with a featured 90s jungle veteran on the lead single.",
+      "genres": ["Jungle", "Drum and Bass"],
+      "bio": "\"Farlands EP\" (December 17, 2026, Up Ya Archives, cat. UYA017) is a four-track EP from Tim Reaper -- \"In On It\" (feat. Harmony), \"Looking Down From Heaven,\" \"Recoil\" and closer \"Farlands\" -- released digitally and on vinyl, with the lead track pairing him with 90s jungle veteran Harmony.",
+      "why_listen": "Sharp, classicist jungle with a genuine old-school feature -- strong material for a set's jungle/DnB stretch.",
+      "links": { "bandcamp": "https://timreaper.bandcamp.com/album/farlands-ep" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://timreaper.bandcamp.com/album/farlands-ep",
+      "release": { "title": "Farlands EP", "release_type": "EP", "date": "2026-12-17" }
+    },
+    {
+      "name": "Kassem Mosse",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist and label discovery -- Honest Jon's Records.",
+      "genres": ["House", "Techno", "Electronic"],
+      "bio": "\"The End Of Everything\" (December 15, 2026, Honest Jon's Records, cat. HJP103) is a four-track EP from Kassem Mosse -- \"Clouded Peeling Laminate,\" \"Second Failed Delivery,\" \"Median Red Line\" and \"Sinking Into Rocks.\"",
+      "why_listen": "Raw, lo-fi house/techno textures from one of the genre's most distinctive stylists -- good for a set's deeper, more idiosyncratic stretch.",
+      "links": { "bandcamp": "https://kmos.bandcamp.com/album/the-end-of-everything" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://kmos.bandcamp.com/album/the-end-of-everything",
+      "release": { "title": "The End Of Everything", "release_type": "EP", "date": "2026-12-15" }
+    }
+  ]
+}
