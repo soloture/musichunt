@@ -1524,5 +1524,28 @@
       "bandcamp": "https://kmos.bandcamp.com"
     },
     "notes": "London label/record shop with a long, eclectic catalogue; released Kassem Mosse's \"The End Of Everything.\""
+  },
+  {
+    "name": "Crosstown Rebels",
+    "source": "discovered",
+    "genres": [
+      "House",
+      "Techno"
+    ],
+    "links": {
+      "bandcamp": "https://crosstownrebels.bandcamp.com"
+    },
+    "notes": "Damian Lazarus's long-running house/techno label."
+  },
+  {
+    "name": "Clergy",
+    "source": "discovered",
+    "genres": [
+      "Techno"
+    ],
+    "links": {
+      "bandcamp": "https://clergyrecords.bandcamp.com"
+    },
+    "notes": "Techno label running an ongoing split-single series (Clergy Splits)."
   }
 ]

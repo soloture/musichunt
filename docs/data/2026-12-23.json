@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "picks": [
+    {
+      "name": "Adam Ten & Yamagucci",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "Already in your library (previously on Rekids). New label discovery -- Crosstown Rebels, who call this their final release of 2026. Exact Bandcamp track page unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root, where it's the top listing.",
+      "genres": ["House", "Techno"],
+      "bio": "\"The K Dance (Retouch)\" (December 18, 2026, Crosstown Rebels) reworks the duo's 2023 cut (first heard on the label's CR20 anniversary comp) with a heavier bassline, driving four-on-the-floor rhythms and extended breakdowns.",
+      "why_listen": "A beefed-up retouch of a label-anniversary favorite -- solid peak-time house/techno ammunition.",
+      "links": { "bandcamp": "https://crosstownrebels.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://crosstownrebels.bandcamp.com",
+      "release": { "title": "The K Dance (Retouch)", "release_type": "single", "date": "2026-12-18" }
+    },
+    {
+      "name": "Cleric & Aidan Rudd",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist and label discovery -- Clergy, a techno-focused imprint running split-single series.",
+      "genres": ["Techno"],
+      "bio": "\"Clergy Splits [06]\" (December 15, 2026, Clergy, cat. CRG044) is a six-track split EP -- three tracks per artist -- with Cleric's side featuring \"The City Never Sleeps [Ripper Mix],\" \"Ghost Signal\" and \"Ruimzicht,\" and Aidan Rudd's side featuring \"Strelok,\" \"Guerilla Etiquette\" and \"Ankle Tap.\"",
+      "why_listen": "A solid six-track dose of peak-time techno from two reliable names on a dedicated split-series imprint.",
+      "links": { "bandcamp": "https://clergyrecords.bandcamp.com/album/clergy-splits-06" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://clergyrecords.bandcamp.com/album/clergy-splits-06",
+      "release": { "title": "Clergy Splits [06]", "release_type": "EP", "date": "2026-12-15" }
+    }
+  ]
+}
