@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-24",
+  "picks": [
+    {
+      "name": "not even noticed",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery -- Tartelet Records already seeded (previously via a RAMZi/Space Ghost remix pick). Remix package for the duo's own debut album.",
+      "genres": ["Electro", "Breakbeat", "Downtempo", "Dub"],
+      "bio": "\"space beyond noise remixes\" (December 4, 2026, Tartelet Records, cat. TART060D) is a five-track remix package for Frankfurt/Leipzig duo not even noticed's debut album, featuring Maruwa and D. Tiffany's remixes of \"diras,\" Paffetti's (aka Black Loops) remix of \"skum,\" and two contrasting Space Ghost versions of \"plune\" -- a club remix and a downtempo remix.",
+      "why_listen": "A strong remix roster reworking field-recording-inflected electro/breakbeat into club and downtempo forms -- flexible material across a set's tempo range.",
+      "links": { "bandcamp": "https://notevennoticed.bandcamp.com/album/space-beyond-noise-remixes" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://notevennoticed.bandcamp.com/album/space-beyond-noise-remixes",
+      "release": { "title": "space beyond noise remixes", "release_type": "EP", "date": "2026-12-04" }
+    },
+    {
+      "name": "Emma-Jean Thackray",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library. New label discovery -- Movementt, her own imprint.",
+      "genres": ["Jazz", "Electronic"],
+      "bio": "\"Dear Miles: A Love Letter\" (December 4, 2026, Movementt) is a six-track EP reimagining Miles Davis repertoire -- \"So What,\" \"One And One,\" \"Seven Steps,\" \"Directions,\" \"That's Jazz\" and \"Tutu\" -- reconciling his improvisational instincts with the rhythmic innovations of jungle, drum and bass and techno.",
+      "why_listen": "Davis standards remade as dancefloor jazz -- a smart, genre-bridging pick for a set's jazzier or more exploratory stretch.",
+      "links": { "bandcamp": "https://ejthackray.bandcamp.com/album/dear-miles-a-love-letter" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://ejthackray.bandcamp.com/album/dear-miles-a-love-letter",
+      "release": { "title": "Dear Miles: A Love Letter", "release_type": "EP", "date": "2026-12-04" }
+    }
+  ]
+}

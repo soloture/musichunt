@@ -1547,5 +1547,17 @@
       "bandcamp": "https://clergyrecords.bandcamp.com"
     },
     "notes": "Techno label running an ongoing split-single series (Clergy Splits)."
+  },
+  {
+    "name": "Movementt",
+    "source": "discovered",
+    "genres": [
+      "Jazz",
+      "Electronic"
+    ],
+    "links": {
+      "bandcamp": "https://ejthackray.bandcamp.com"
+    },
+    "notes": "Emma-Jean Thackray's own label."
   }
 ]
