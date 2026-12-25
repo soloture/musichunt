@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "picks": [
+    {
+      "name": "Addison Groove",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library (previously with Sam Binga on Pineapple Records). Self-released single, no separate label.",
+      "genres": ["Electro", "Footwork", "UK Bass"],
+      "bio": "\"Gangsta Walk\" (December 4, 2026, self-released) is a two-track single -- \"Feel What I'm Sayin'\" and \"Gangsta Walk\" -- billed by the Bristol producer as his last single of the year, drawn from tracks that had featured in his sets over the past few months.",
+      "why_listen": "Juke/footwork-rooted electro straight from the artist's own sets -- reliable, functional club material.",
+      "links": { "bandcamp": "https://addisongroove.bandcamp.com/album/gangsta-walk" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://addisongroove.bandcamp.com/album/gangsta-walk",
+      "release": { "title": "Gangsta Walk", "release_type": "single", "date": "2026-12-04" }
+    },
+    {
+      "name": "Reflex Blue",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist and label discovery -- 20/20 Vision (Leeds). Also has a run of releases on Kalahari Oyster Cult (already seeded).",
+      "genres": ["Tech House", "Minimal Techno", "Electro", "Breakbeat"],
+      "bio": "\"Network Operator\" (December 4, 2026, 20/20 Vision, cat. EPE012) is a four-track EP -- \"Network Operator,\" \"Entropic,\" \"Thoughts Rewired\" and \"LLL\" -- from Australian producer Cooper Fraser's Reflex Blue alias, inaugurating a new phase of the label's Exit Planet Earth solo EP series.",
+      "why_listen": "Sharp, electro-leaning tech house/minimal techno from a producer with serious pedigree -- solid driving material for a set's techier stretch.",
+      "links": { "bandcamp": "https://2020vision.bandcamp.com/album/epe012-network-operator" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://2020vision.bandcamp.com/album/epe012-network-operator",
+      "release": { "title": "Network Operator", "release_type": "EP", "date": "2026-12-04" }
+    }
+  ]
+}

@@ -1559,5 +1559,18 @@
       "bandcamp": "https://ejthackray.bandcamp.com"
     },
     "notes": "Emma-Jean Thackray's own label."
+  },
+  {
+    "name": "20/20 Vision",
+    "source": "discovered",
+    "genres": [
+      "Tech House",
+      "Minimal Techno",
+      "Electro"
+    ],
+    "links": {
+      "bandcamp": "https://2020vision.bandcamp.com"
+    },
+    "notes": "Leeds-based electronic label; runs the Exit Planet Earth solo EP series."
   }
 ]
