@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "picks": [
+    {
+      "name": "Melchior Sultana",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Oath (already seeded). His first LP in four years.",
+      "genres": ["Deep House", "Italo", "Jazz"],
+      "bio": "\"Loyalty Over Relevance\" (December 4, 2026, Oath, cat. OATH032) is a 13-track album from multi-instrumentalist Melchior Sultana -- including \"Mediterraneo,\" \"Space Chord,\" \"Get Low,\" \"Resist\" and \"Repeat\" -- deep house with Italo warmth and jazz-tinged chords, drawing on Mediterranean culture and landscapes from his upbringing in Malta.",
+      "why_listen": "Warm, jazz-inflected deep house with real Italo texture -- a rich, varied full-length for a set's smoother stretches.",
+      "links": { "bandcamp": "https://oathcreations.bandcamp.com/album/loyalty-over-relevance" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://oathcreations.bandcamp.com/album/loyalty-over-relevance",
+      "release": { "title": "Loyalty Over Relevance", "release_type": "album", "date": "2026-12-04" }
+    },
+    {
+      "name": "LLL",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Star Creature (already seeded, via Felipe Gordon). Exact release-page link unconfirmable via search, so the purchase link points to the artist's confirmed-live Bandcamp root.",
+      "genres": ["House", "Acid House", "Techno"],
+      "bio": "\"HELLLINN Volume 2\" (December 2026, Star Creature, cat. SC1278) is a five-track 12\" from Helsinki producer LLL -- \"Skeetoz,\" \"Synced Up,\" \"Laying In Slime,\" \"Camp Feedback\" and \"WT\" -- mixing Chicago jackin' house and acid with the Helsinki club scene's own unhinged edge.",
+      "why_listen": "Raw, acid-flecked jackin' house with a distinct EU-meets-Chicago attitude -- good peak-time ammunition.",
+      "links": { "bandcamp": "https://helllinn.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://helllinn.bandcamp.com",
+      "release": { "title": "HELLLINN Volume 2", "release_type": "EP", "date": "2026-12-04" }
+    }
+  ]
+}

@@ -8521,5 +8521,35 @@
     "playlists": [],
     "track_count": 0,
     "notes": "Cooper Fraser; Australian producer, also runs the Spanish imprint Reflex Blue."
+  },
+  {
+    "name": "Melchior Sultana",
+    "source": "discovered",
+    "genres": [
+      "Deep House",
+      "Italo",
+      "Jazz"
+    ],
+    "labels": [
+      "Oath"
+    ],
+    "playlists": [],
+    "track_count": 0,
+    "notes": "Multi-instrumentalist from Malta drawing on Mediterranean culture and landscapes."
+  },
+  {
+    "name": "LLL",
+    "source": "discovered",
+    "genres": [
+      "House",
+      "Acid House",
+      "Techno"
+    ],
+    "labels": [
+      "Star Creature"
+    ],
+    "playlists": [],
+    "track_count": 0,
+    "notes": "Helsinki producer; runs the ongoing Helllinn series on Star Creature."
   }
 ]
