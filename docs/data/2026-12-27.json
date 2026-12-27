@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-27",
+  "picks": [
+    {
+      "name": "Michael Grigoni & Pan American",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery. Self-released. All proceeds reportedly go to the Young Center for Immigrant Children's Rights.",
+      "genres": ["Ambient", "Instrumental"],
+      "bio": "\"Love's Pure Light\" (December 4, 2026, self-released) is an eight-track ambient holiday album from pedal/lap steel player Michael Grigoni and Mark Nelson's Pan American project -- original pieces alongside reworked traditional melodies including \"In the Bleak Midwinter,\" \"Silent Night\" and \"Auld Lang Syne,\" mastered by Taylor Deupree.",
+      "why_listen": "A quiet, warm pedal-steel meditation on the season -- good for a set's calmest, most reflective moments.",
+      "links": { "bandcamp": "https://panamerican.bandcamp.com/album/loves-pure-light" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://panamerican.bandcamp.com/album/loves-pure-light",
+      "release": { "title": "Love's Pure Light", "release_type": "album", "date": "2026-12-04" }
+    },
+    {
+      "name": "DJ Sliink",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library (seeded as MikeQ & Dj Sliink). This release is solo, self-released.",
+      "genres": ["Jersey Club", "Hip Hop", "R&B"],
+      "bio": "\"DJ Sliink Presents 'The Vault'\" (December 4, 2026, self-released) is a jersey club remix collection including a BabyDaiz 'ALLONSY' remix, \"PUMP\" with MvnnyMusik, \"Go Brooklyn,\" and a \"Da Da Dum\" remix with Boombby.",
+      "why_listen": "High-energy jersey club edits and remixes straight from one of the genre's key figures -- useful for a set's bouncier stretch.",
+      "links": { "bandcamp": "https://djsliink.bandcamp.com/album/dj-sliink-presents-the-vault" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://djsliink.bandcamp.com/album/dj-sliink-presents-the-vault",
+      "release": { "title": "DJ Sliink Presents \"The Vault\"", "release_type": "album", "date": "2026-12-04" }
+    }
+  ]
+}
