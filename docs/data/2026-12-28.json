@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "picks": [
+    {
+      "name": "Various Artists",
+      "type": "label",
+      "source_type": "label_watch",
+      "source_note": "New compilation on Dekmantel Records (already seeded). Includes Kassian's \"Glasswork\" from the already-picked \"Still Moving\" EP alongside otherwise new cuts. Exact release-page link unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root.",
+      "genres": ["Techno", "House"],
+      "bio": "\"Dekmantel - Best of 2026\" (December 18, 2026, Dekmantel Records, cat. DKMNTL2026) is a 16-track label retrospective featuring Sam Goku, Shed, Steffi, Function x Nastia Reigel, Efdemin, Simo Cell & Abdullah Miniawy, Steve Rachmad, Ploy, Dimi Angelis and Kassian among others.",
+      "why_listen": "A broad snapshot of a reliably strong techno/house label's year -- plenty of variety for digging deeper into new names.",
+      "links": { "bandcamp": "https://dekmantel.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://dekmantel.bandcamp.com",
+      "release": { "title": "Dekmantel - Best of 2026", "release_type": "compilation", "date": "2026-12-18" }
+    },
+    {
+      "name": "Macadam",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist discovery -- Four Flies Records (already seeded, via Alessandroni and related library/soundtrack picks).",
+      "genres": ["Soundtrack", "Library Music"],
+      "bio": "\"L'Empreinte Inversee\" (December 4, 2026, Four Flies Records, cat. FLIES85) is a 22-track soundtrack album from Leipzig-based project Macadam, reconstructing a score for a lost French noir film by Jean-Claude Dumont set in the windswept landscapes of the Camargue.",
+      "why_listen": "Moody, cinematic library-style soundtrack work -- atmospheric material for a set's more narrative or transitional moments.",
+      "links": { "bandcamp": "https://fourfliesrecords.bandcamp.com/album/lempreinte-invers-e" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://fourfliesrecords.bandcamp.com/album/lempreinte-invers-e",
+      "release": { "title": "L'Empreinte Inversee", "release_type": "album", "date": "2026-12-04" }
+    }
+  ]
+}
