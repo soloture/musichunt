@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "picks": [
+    {
+      "name": "Abuk",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Amancay (already seeded). Exact release-page link unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root.",
+      "genres": ["House", "Melodic House", "Minimal / Deep Tech"],
+      "bio": "\"Little Habana EP\" (December 9, 2026, Amancay, cat. AMNCYM009) is a three-track EP from Buenos Aires producer Abuk -- \"Dirty Fucks,\" \"Little Habana\" and an Agustin Giri 'not so slow' remix of the title track.",
+      "why_listen": "Warm melodic house with a deep-tech edge -- solid groove-driven material for a set's rolling stretch.",
+      "links": { "bandcamp": "https://amancaymusica.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://amancaymusica.bandcamp.com",
+      "release": { "title": "Little Habana EP", "release_type": "EP", "date": "2026-12-09" }
+    },
+    {
+      "name": "Laima Adelaide",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Delsin Records (already seeded). Her Delsin debut.",
+      "genres": ["Techno", "House"],
+      "bio": "\"Blur\" (December 18, 2026, Delsin Records, cat. DSR-C28) is a four-track EP from Stuttgart-based sound engineer, producer and DJ Laima Adelaide -- \"Skalar,\" \"Contour,\" \"Blur\" and \"Follow\" -- murky, driving techno with a glimmer of light in every track.",
+      "why_listen": "Deep, driving techno with real atmosphere -- a strong pick for a set's darker, more hypnotic stretch.",
+      "links": { "bandcamp": "https://laimaadelaide.bandcamp.com/album/blur" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://laimaadelaide.bandcamp.com/album/blur",
+      "release": { "title": "Blur", "release_type": "EP", "date": "2026-12-18" }
+    }
+  ]
+}
