@@ -1572,5 +1572,17 @@
       "bandcamp": "https://2020vision.bandcamp.com"
     },
     "notes": "Leeds-based electronic label; runs the Exit Planet Earth solo EP series."
+  },
+  {
+    "name": "Manjam Records",
+    "source": "discovered",
+    "genres": [
+      "Hip Hop",
+      "Rap"
+    ],
+    "links": {
+      "bandcamp": "https://manjam.bandcamp.com"
+    },
+    "notes": "Independent Palestinian label based in Cairo."
   }
 ]

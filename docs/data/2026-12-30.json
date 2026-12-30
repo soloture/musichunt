@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "name": "Etto",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist and label discovery -- Manjam Records, an independent Palestinian label based in Cairo.",
+      "genres": ["Hip Hop", "Rap"],
+      "bio": "\"1227\" (December 27, 2026, Manjam Records) is a six-track release from Etto -- \"Second Entrance,\" \"5areeta,\" \"Ironman,\" \"DNDNDN,\" \"El Maktoob\" and \"Tafaseel.\"",
+      "why_listen": "Fresh Arabic-language hip-hop from an independent Cairo-based label -- a good one to dig into for a change of pace between electronic stretches.",
+      "links": { "bandcamp": "https://etto.bandcamp.com/album/1227" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://etto.bandcamp.com/album/1227",
+      "release": { "title": "1227", "release_type": "album", "date": "2026-12-27" }
+    },
+    {
+      "name": "DJ Manny",
+      "type": "artist",
+      "source_type": "dj_set_artist",
+      "source_note": "Already in your library (previously with DJ Phil on Hyperdub). New solo EP on Moveltraxx (already seeded).",
+      "genres": ["Footwork", "House", "Juke"],
+      "bio": "\"Will Be Dancing EP\" (November 29, 2026, Moveltraxx, cat. MTXLT911) is a five-track EP from Chicago footwork veteran DJ Manny -- \"House Music,\" \"Cruising I-90,\" \"Will Be Dancing\" and \"Cumbia 26\" among them -- folding house, cumbia and Detroit techno into his footwork rhythms.",
+      "why_listen": "Genre-blending footwork from a DJ Rashad protege -- versatile, high-energy material across house and juke-leaning sets.",
+      "links": { "bandcamp": "https://djmanny1.bandcamp.com/album/mtxlt911-will-be-dancing-ep" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://djmanny1.bandcamp.com/album/mtxlt911-will-be-dancing-ep",
+      "release": { "title": "Will Be Dancing EP", "release_type": "EP", "date": "2026-11-29" }
+    }
+  ]
+}
