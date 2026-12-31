@@ -1584,5 +1584,18 @@
       "bandcamp": "https://manjam.bandcamp.com"
     },
     "notes": "Independent Palestinian label based in Cairo."
+  },
+  {
+    "name": "Teenage Menopause Records",
+    "source": "discovered",
+    "genres": [
+      "Dub",
+      "Bass",
+      "Downtempo"
+    ],
+    "links": {
+      "bandcamp": "https://teenagemenopause.bandcamp.com"
+    },
+    "notes": "French label releasing heavy, bass-focused dub and downtempo."
   }
 ]

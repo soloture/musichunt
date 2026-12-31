@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "picks": [
+    {
+      "name": "DNZA, Undrwght & Entranas",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on N.A.A.F.I (already seeded). Sketched out in a single Tlaxcala studio session during Entranas's first visit to Mexico. Exact release-page link unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root.",
+      "genres": ["Club", "Bass", "Latin Electronic"],
+      "bio": "\"Atrabancado\" (December 6, 2026, N.A.A.F.I, cat. NF122) is a six-track EP -- \"Sahumerio,\" \"Atrabancado,\" \"Cirio,\" \"Choclo,\" \"Chirimoya\" (feat. Oblivess) and \"Plasma\" -- bringing Latin American rhythms into contact with the weight of bass music.",
+      "why_listen": "Dense, bass-heavy club music rooted in Latin American rhythm -- strong material for a set's heavier, more experimental stretch.",
+      "links": { "bandcamp": "https://naafi.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://naafi.bandcamp.com",
+      "release": { "title": "Atrabancado", "release_type": "EP", "date": "2026-12-06" }
+    },
+    {
+      "name": "Warzabart & bane:9",
+      "type": "artist",
+      "source_type": "similar",
+      "source_note": "New artist and label discovery -- Teenage Menopause Records. Project grew out of a residency at La Berge in Mareuil-sur-Cher, featuring NVST on vocals.",
+      "genres": ["Dub", "Bass", "Downtempo"],
+      "bio": "\"Riddim de Mareuil\" (December 4, 2026, Teenage Menopause Records, cat. TMR057) is a nine-track album -- including \"Get High\" (feat. NVST), \"WD41 Dub,\" the title track and \"Mushroom Dub\" -- heavy, grainy dub with low BPM and deep bass, sitting between bass music and down-steppa.",
+      "why_listen": "Heavy, atmospheric dub-bass with real low-end weight -- good for a set's slower, more hypnotic stretch.",
+      "links": { "bandcamp": "https://teenagemenopause.bandcamp.com/album/riddim-de-mareuil" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://teenagemenopause.bandcamp.com/album/riddim-de-mareuil",
+      "release": { "title": "Riddim de Mareuil", "release_type": "album", "date": "2026-12-04" }
+    }
+  ]
+}
