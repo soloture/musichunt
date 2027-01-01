@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "picks": [
+    {
+      "name": "William Kiss",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Rhythm Section International (already seeded). His label debut.",
+      "genres": ["House", "Techno", "Deep House"],
+      "bio": "\"Sticky\" (December 4, 2026, Rhythm Section International) is a four-track EP from Melbourne producer William Kiss -- \"Sticky,\" \"Lemme Hear Ya!,\" \"Tribal Cutz\" and \"STRUT\" -- 909-style grooves, tribal percussion and ballroom-style vocal samples, the title track taking its lead from the school of Ben Sims with UK bass touches.",
+      "why_listen": "High-energy, percussive house with UK bass touches -- a confident label debut worth digging into for a set's peak-time stretch.",
+      "links": { "bandcamp": "https://williamkiss.bandcamp.com/album/sticky" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://williamkiss.bandcamp.com/album/sticky",
+      "release": { "title": "Sticky", "release_type": "EP", "date": "2026-12-04" }
+    },
+    {
+      "name": "Alex Attias",
+      "type": "artist",
+      "source_type": "label_watch",
+      "source_note": "New artist discovery on Star Creature (already seeded, via LLL and Felipe Gordon). Exact release-page link unconfirmable via search, so the purchase link points to the label's confirmed-live Bandcamp root.",
+      "genres": ["Deep House", "Disco", "Boogie"],
+      "bio": "\"Alex Attias Presents Moody\" (December 11, 2026, Star Creature, cat. SC7098) is a two-track 7\" cover of ESG's \"Moody\" -- a vocal version featuring guest vocalist Tarah Petersen, plus an instrumental -- styled with deep house, disco and boogie flourishes.",
+      "why_listen": "A warm, soulful reworking of an ESG classic -- good for a set's disco/boogie-leaning stretch.",
+      "links": { "bandcamp": "https://starcreature.bandcamp.com" },
+      "bandcamp_embed": null,
+      "purchase_link": "https://starcreature.bandcamp.com",
+      "release": { "title": "Alex Attias Presents Moody", "release_type": "single", "date": "2026-12-11" }
+    }
+  ]
+}
